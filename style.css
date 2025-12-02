@@ -1,0 +1,84 @@
+
+:root{
+  --bg:#e8fff4;
+  --panel:#f0fff7;
+  --accent:#2ecc71;
+  --accent-2:#27ae60;
+  --muted:#6b8f73;
+  --sidebar:#1f5b2b;
+  --white:#fff;
+  --radius:12px;
+  --maxw:1100px;
+  font-synthesis: none;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Arial;
+  color:#222;
+
+  background-image: url('seniorconnect/assets/img/images.jpg'); 
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: var(--bg); 
+}
+
+.app-container{
+  
+  background: var(--white);
+  
+  display:flex;
+  min-height:100vh;
+  max-width:1400px;
+  margin:24px auto;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 8px 30px rgba(50,50,70,0.08)
+}
+.sidebar{
+  width:240px;background:linear-gradient(180deg,var(--sidebar),#123e1a);color:#fff;padding:20px 16px;flex-shrink:0;
+}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.logo{width:38px;height:38px;border-radius:8px;object-fit:cover}
+.sidebar h1{font-size:18px;margin:0;font-weight:600}
+.sidebar nav a{display:block;color:#ddd;padding:12px;border-radius:10px;margin:8px 0;text-decoration:none}
+.sidebar nav a:hover{background:rgba(255,255,255,0.05);color:#fff}
+.logout{margin-top:12px;color:#ffdddd}
+.main-content{
+  flex:1;
+ 
+  background: var(--panel);
+  padding:18px
+}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:8px 0}
+.search input{padding:10px 14px;border-radius:12px;border:1px solid #e6e6ef;background:#fff;min-width:240px}
+.content{margin-top:14px}
+.panel{
+  
+  background: var(--panel);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow:0 6px 18px rgba(40,30,80,0.04);
+  margin-bottom:16px;
+}
+.dashboard-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:14px;border-radius:12px}
+.kpi{display:flex;justify-content:space-between;align-items:center}
+.kpi h3{margin:0}
+.btn{
+  display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;text-decoration:none;border:none;cursor:pointer
+}
+.form-row{display:flex;gap:8px;align-items:center}
+.input, input, select, textarea{padding:10px;border-radius:10px;border:1px solid #eceaf5;background:#fff;min-height:40px}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:12px;border-radius:10px;margin-bottom:8px;background:#fbfbff;display:flex;justify-content:space-between;align-items:center}
+.small{font-size:13px;color:var(--muted)}
+.actions .btn-danger{background:#ff6b6b}
+@media(max-width:900px){
+  .dashboard-grid{grid-template-columns:1fr}
+  .sidebar{display:none}
+}
